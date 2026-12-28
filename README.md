@@ -1,5 +1,6 @@
 # Sales Performance Analysis & Interactive Dashboard
-
+![Sales Dashboard Preview]
+(Sales-Dashboard-preview.png)
 ## Project Overview
 
 This project involved analysing sales data using Microsoft Excel to identify business performance trends, evaluate key performance indicators (KPIs), and present useful insights through an interactive dashboard.
